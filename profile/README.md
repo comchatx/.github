@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-ComChatX is where Amazon sellers put cx to work. cx looks up the data, makes the plan and carries it out within what you allow.
+ComChatX — Turning Amazon sellers' front-line staff into industry experts. cx looks up the data, makes the plan and carries it out within what you allow.
 
 **It does the work.** cx changes your listings, prices and ads through the plugins you install, then tells you what it did. Ask, and it gives its reasons.
 
